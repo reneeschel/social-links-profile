@@ -57,7 +57,7 @@ ul {
 
 .card {
     background-color: var(--med-grey); 
-    margin: 7.281rem auto;
+    margin: 10.906rem auto auto auto;
     border-radius: 0.75rem;
     max-width: 20.438rem;
     padding: 1.5rem;
